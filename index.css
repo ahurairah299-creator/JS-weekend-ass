@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: grey;
+}
+
+.container {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+}
+
+#form {
+    border-radius: 10px;
+    width: 400px;
+    height: auto;
+    padding: 20px;
+    backdrop-filter: blur(8px);
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+#form p {
+    text-align: left;
+    margin-left: 35px;
+    font-size: 15px;
+}
+
+.insider {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    position: relative;
+}
+
+.insider label {
+    text-align: left;
+    padding-left: 30px;
+}
+
+.insider input {
+    width: 320px;
+    position: relative;
+    left: 30px;
+    height: 25px;
+    padding: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    margin: 10px;
+    background-color: rgba(0, 0, 255, 0.7);
+    border: none;
+    width: 320px;
+    height: 35px;
+    color: white;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgba(0, 0, 255, 0.85);
+}
+
+.checkbox {
+    position: relative;
+    right: 20px;
+    padding: 10px;
+}
+
+.laslas {
+    color: blue;
+    cursor: pointer;
+}
+
+
+.insider.success input {
+    border-color: rgb(64, 221, 64);
+}
+
+.insider.error input {
+    border-color: red;
+}
+
+.error-message {
+    color: red;
+    font-size: 13px;
+    text-align: left;
+    padding-left: 30px;
+    margin-top: 2px;
+}
+
+
+#success-message {
+    color: green;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
